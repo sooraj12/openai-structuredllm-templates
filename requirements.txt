@@ -1,0 +1,20 @@
+# LangChain and OpenAI integration
+langchain-openai>=0.1.0
+langchain-core>=0.1.0
+
+# LangSmith for tracing and observability
+langsmith>=0.1.0
+
+# Structured data validation
+pydantic>=2.0.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Additional utilities
+typing-extensions>=4.0.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0

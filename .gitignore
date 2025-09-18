@@ -1,0 +1,6 @@
+venv
+.mcp.json
+.claude
+.env
+__pycache__
+.python-version
